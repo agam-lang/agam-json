@@ -1,0 +1,5 @@
+// agam-json — JSON parsing and serialization
+// This is the library entry point.
+
+pub fn version() -> str:
+    return "0.1.0"

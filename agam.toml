@@ -1,0 +1,13 @@
+[project]
+name = "agam-json"
+version = "0.1.0"
+description = "JSON parsing and serialization"
+license = "MIT OR Apache-2.0"
+authors = ["The Agam Language Authors"]
+repository = "https://github.com/agam-lang/agam-json"
+
+[dependencies]
+# Core dependencies will be added as the library develops
+
+[dev-dependencies]
+# Test dependencies
